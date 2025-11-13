@@ -1,4 +1,4 @@
-# COVID-19 CT Longitudinal Lung Analysis
+# COVID-19 CT  Lung Analysis ( can do others as well)
 
 *Segment • Register • Quantify changes in lung infection over time from 3D chest CT.*
 
